@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T13:18:47.504281",
+  "data": "{\"problem_statement\":\"Minimizing the cost associated with collecting labeled observations from a data stream.\",\"methodology\":\"Survey of active learning strategies, focusing on static pool-based and stream-based active learning.\",\"dataset_used\":\"Not specified\",\"evaluation_metrics\":\"Not specified\",\"accuracy\":\"Not specified\",\"limitations\":\"Challenges and limitations of existing approaches, including the difficulty of selecting the most informative observations for labeling in real-time.\"}"
+}

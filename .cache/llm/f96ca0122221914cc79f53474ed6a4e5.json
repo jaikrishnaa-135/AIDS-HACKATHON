@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-03-02T15:10:08.293314",
+  "data": "{\n  \"problem_statement\": \"Distributed Continuous Range-Skyline Query Monitoring over the Internet of Mobile Things\",\n  \"methodology\": \"Proposed an effective and non-centralized approach, Distributed Continuous Range-Skyline Query process (DCRSQ process), for supporting RSQ and CRSQ in mobile environments.\",\n  \"dataset_used\": \"Not specified\",\n  \"evaluation_metrics\": \"Cost and extensive simulated experiments\",\n  \"accuracy\": \"Outperforms existing approaches in different scenarios and aspects\",\n  \"limitations\": \"Sensitive to the number of moving objects\"\n}"
+}

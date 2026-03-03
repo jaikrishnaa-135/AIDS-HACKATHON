@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-03-02T15:10:08.237831",
+  "data": "{\n  \"problem_statement\": \"Physical-layer authentication limitations in IoT devices due to channel fluctuations, reconciliation overhead, and lack of secrecy of generated authentication keys.\",\n  \"methodology\": \"Proposed a novel, secure, and lightweight continuous authentication scheme for IoT device authentication using transmission model properties for seed generation and device authentication.\",\n  \"dataset_used\": \"Not specified\",\n  \"evaluation_metrics\": \"Misdetection rate of illegitimate devices, false alarm rate, signal-to-noise ratio, and computational complexity.\",\n  \"accuracy\": \"Near threefold decrease in misdetection rate and close to zero false alarm rate in various system settings.\",\n  \"limitations\": \"Not specified\"\n}"
+}

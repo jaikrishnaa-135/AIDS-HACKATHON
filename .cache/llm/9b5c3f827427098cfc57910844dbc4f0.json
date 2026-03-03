@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T13:18:47.504857",
+  "data": "{\n  \"problem_statement\": \"The ability to explain decisions made by machine learning models remains one of the most significant hurdles towards widespread adoption of AI in highly sensitive areas.\",\n  \"methodology\": \"A novel approach inspired by methods from the energy landscapes field, developed in the physical sciences, to identify relevant features of the input data.\",\n  \"dataset_used\": \"Not specified\",\n  \"evaluation_metrics\": \"Not specified\",\n  \"accuracy\": \"Not specified\",\n  \"limitations\": \"No such approach exists for machine learning loss landscapes\"\n}"
+}

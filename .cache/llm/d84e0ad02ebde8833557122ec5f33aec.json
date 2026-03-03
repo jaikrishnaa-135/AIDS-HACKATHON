@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-24T20:48:44.159026",
+  "data": "{\n  \"problem_statement\": \"Long-term efficacy and safety of antiretroviral therapy in HIV-1 infected adults\",\n  \"methodology\": \"Systematic review of major databases\",\n  \"dataset_used\": \"25 studies\",\n  \"evaluation_metrics\": \"Viral suppression, immune recovery, risk of AIDS-defining illnesses, mortality\",\n  \"accuracy\": \"Not specified\",\n  \"limitations\": \"Not specified\"\n}"
+}

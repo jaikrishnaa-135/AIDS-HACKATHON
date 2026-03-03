@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-03-02T15:10:08.198522",
+  "data": "{\n  \"problem_statement\": \"Developing Sense-Compute-Control (SCC) applications in the Internet of Things and Services (IoTS) using Agent-Oriented Software Engineering (AOSE) and Belief-Desire-Intention (BDI) intelligent agents.\",\n  \"methodology\": \"Employing BDI intelligent agents with sense-deliberate-act cycle for SCC applications in IoTS.\",\n  \"dataset_used\": \"Not specified\",\n  \"evaluation_metrics\": \"Not specified\",\n  \"accuracy\": \"Not specified\",\n  \"limitations\": \"Highly constrained heterogeneous devices in IoTS, existing BDI agent frameworks not suitable for IoTS, and challenges in addressing these issues.\"\n}"
+}

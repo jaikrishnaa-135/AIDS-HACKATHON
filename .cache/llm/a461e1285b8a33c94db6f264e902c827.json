@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T13:39:45.760095",
+  "data": "{\n  \"problem_statement\": \"Understanding the effect of structural disintegration on the martensitic transformation temperature in off-stoichiometric Ni$_2$Mn$_{2-y}$In$_y$ alloys.\",\n  \"methodology\": \"Investigations of the local structure of the constituent atoms in temper annealed and rapidly quenched off-stoichiometric Ni$_2$Mn$_{2-y}$In$_y$ alloys.\",\n  \"dataset_used\": \"Not specified\",\n  \"evaluation_metrics\": \"Not specified\",\n  \"accuracy\": \"Not specified\",\n  \"limitations\": \"The structural disintegration of the alloys upon temper annealing may lead to a loss of their original properties.\"\n}"
+}

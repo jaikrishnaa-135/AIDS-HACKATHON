@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-03-03T20:11:12.550993",
+  "data": "{\"problem_statement\":\"IoT-Based Smart Grid Management: A Real-Time Monitoring System\",\"methodology\":\"Developing a machine learning model to predict energy consumption patterns and identify anomalies in the grid\",\"dataset_used\":\"1000 smart meters and 500 IoT sensors\",\"evaluation_metrics\":\"15% reduction in energy waste and a 20% increase in grid efficiency\",\"accuracy\":\"Not specified\",\"limitations\":\"Not specified\"}"
+}

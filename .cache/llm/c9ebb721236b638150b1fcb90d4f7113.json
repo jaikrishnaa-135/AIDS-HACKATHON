@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T13:39:45.756609",
+  "data": "{\"problem_statement\":\"Ferromagnetic interactions and martensitic transformation in Fe doped Ni-Mn-In shape memory alloys\",\"methodology\":\"Differential scanning calorimetry, magnetization, resistivity, X-ray diffraction (XRD) and EXAFS\",\"dataset_used\":\"Ni$_{2}$MnIn$_{1-x}$Fe$_{x}$ ($0 \\le x \\le 0.6$) alloys, Ni$_{2}$Mn$_{1.5}$In$_{1-y}$Fe$_{y}$ and Ni$_{2}$Mn$_{1.6}$In$_{1-y}$Fe$_{y}$\",\"evaluation_metrics\":\"Not specified\",\"accuracy\":\"Not specified\",\"limitations\":\"Suppression of martensitic transformation due to ferromagnetic interactions and structural disorder induced by Fe\"}"
+}

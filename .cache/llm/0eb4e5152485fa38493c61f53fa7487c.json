@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T14:55:37.059588",
+  "data": "{\"problem_statement\":\"Marine IoT systems face challenges in efficiently and reliably collecting and computing a huge amount of maritime data due to unpredictable climate changes and extreme channel conditions of maritime networks.\",\"methodology\":\"Hybrid LEO and UAV edge computing method in space-air-sea integrated networks for marine IoT systems, with two types of edge servers mounted on UAVs and LEO satellites endowed with computational capabilities for real-time utilization of data collected from ocean IoT sensors.\",\"dataset_used\":\"Not specified\",\"evaluation_metrics\":\"Not specified\",\"accuracy\":\"Not specified\",\"limitations\":\"Not specified\"}"
+}

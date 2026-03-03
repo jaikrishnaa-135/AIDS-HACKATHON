@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-24T20:46:36.003638",
+  "data": "{\n  \"problem_statement\": \"Emergence of HIV-1 drug resistance mutations in patients receiving antiretroviral therapy in Sub-Saharan Africa\",\n  \"methodology\": \"1,200 patients were enrolled and their plasma samples were analyzed for HIV-1 RNA and drug resistance mutations\",\n  \"dataset_used\": \"1,200 patients' plasma samples\",\n  \"evaluation_metrics\": \"Not specified\",\n  \"accuracy\": \"22.5% of patients developed drug resistance mutations\",\n  \"limitations\": \"Not specified\"\n}"
+}

@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T14:05:10.028156",
+  "data": "{\n  \"problem_statement\": \"Energy consumption of HELLO messages in mobile ad-hoc networks\",\n  \"methodology\": \"Proposed Minus HELLO devoid routing protocols\",\n  \"dataset_used\": \"Not specified\",\n  \"evaluation_metrics\": \"Average lifetime of nodes, network throughput, number of route re-discovery\",\n  \"accuracy\": \"Not specified\",\n  \"limitations\": \"Not specified\"\n}"
+}

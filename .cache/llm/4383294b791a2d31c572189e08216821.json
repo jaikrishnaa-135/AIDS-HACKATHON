@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T13:39:45.756724",
+  "data": "{\n  \"problem_statement\": \"Understanding the giant magnetocaloric entropy contributions in Ni-Mn-In alloys\",\n  \"methodology\": \"Calorimetric and magnetic studies of four compositions\",\n  \"dataset_used\": \"Four compositions of Ni-Mn-In alloys\",\n  \"evaluation_metrics\": \"Entropy changes contributions, maximum field-induced entropy change\",\n  \"accuracy\": \"Not specified\",\n  \"limitations\": \"Not specified\"\n}"
+}

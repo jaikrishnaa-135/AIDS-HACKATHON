@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-26T14:55:11.613102",
+  "data": "{\n  \"problem_statement\": \"Traditional ML workflows require specialized skills, infrastructure, and resources, limiting accessibility for many healthcare professionals.\",\n  \"methodology\": \"BigQuery ML Cloud service helps healthcare researchers and data analysts to build and deploy models using SQL, without need for advanced ML knowledge.\",\n  \"dataset_used\": \"Diabetes Health Indicators Dataset\",\n  \"evaluation_metrics\": \"Not specified\",\n  \"accuracy\": \"The Boosted Tree model achieved the highest performance among the three models\",\n  \"limitations\": \"Not specified\"\n}"
+}

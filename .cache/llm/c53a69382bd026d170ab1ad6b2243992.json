@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-03-03T20:11:12.498944",
+  "data": "{\"problem_statement\":\"Secure communication in IoT networks\",\"methodology\":\"Comparative study of encryption protocols\",\"dataset_used\":\"1000 IoT devices in a smart home environment\",\"evaluation_metrics\":\"Key exchange mechanisms and cryptographic primitives\",\"accuracy\":\"ECDH protocol offers the best balance between security and efficiency\",\"limitations\":\"Not specified\"}"
+}

@@ -1,0 +1,4 @@
+{
+  "timestamp": "2026-02-24T20:46:35.998919",
+  "data": "{\n  \"problem_statement\": \"HIV-1 drug resistance in patients with virological failure on first-line antiretroviral therapy (ART)\",\n  \"methodology\": \"Retrospective cohort study\",\n  \"dataset_used\": \"500 patients who had failed first-line ART and underwent genotypic resistance testing\",\n  \"evaluation_metrics\": \"Not specified\",\n  \"accuracy\": \"Not specified\",\n  \"limitations\": \"Not specified\"\n}"
+}
